@@ -11,4 +11,5 @@ We provided sample codes for downloading and outputting files using:
 * Using HttpResponse
 * Using StreamingHttpResponse
 * Using FileResponse
-##The codes can be found in _file_download/views.py_
+
+The codes can be found in _file_download/views.py_
