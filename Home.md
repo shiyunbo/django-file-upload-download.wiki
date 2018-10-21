@@ -7,4 +7,8 @@ We provided demo codes for 3 methods of uploading files using Django. They can b
 # Uploading Multiple Files
 We will provide codes later.
 # Downloading and Outputting Large Files 
-We will provide codes later.
+We provided sample codes for downloading files using:
+* Using HttpResponse
+* Using StreamingHttpResponse
+* Using FileResponse
+The codes can be found in _file_download/views.py_
